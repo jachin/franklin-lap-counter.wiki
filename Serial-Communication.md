@@ -26,6 +26,37 @@ A little more formatting
 #   202 4321    0   xC249
 ```
 
+I think `202` is the sensor ID. I have no idea what the `0` is or what the `xC249` is, but I think `xC249` flags this message as some sort of heartbeat message.
+
+I think the `4321` is the message index that I think resets at the start of a new race.
+
+## Lap
+
+```
+Kinda raw version
+\x01@\t202\t4323\t1000813\t20.64\t151\t111\t0\tx5724
+
+```
+A little more formatting
+```
+@   202 4323    1000813    20.64    151    111    0 x5724
+```
+I think the `@` means is message about lap. I think the `202` is the sensor ID.
+
+`4323` is that index (I think).
+
+`1000813` is the ID of the transmitter on the RC car (you can see the number on them)
+
+`20.64` is the total time the race has gone on so far.
+
+`151` no idea
+
+`111` no idea
+
+`0` no idea
+
+`x5724` hopefully something that IDs this as a lap message because that's what I'm using it for.
+
 ```
 Hardware message: {'type': 'debug', 'message': 'Read line: None'}
 Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4320\t1000813\t14.02\t255\t111\t0\tx5724'}
