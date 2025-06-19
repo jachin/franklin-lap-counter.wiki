@@ -1,3 +1,13 @@
+# Connecting to the lap counter
+
+Plugging it in it shows up as `/dev/ttyUSB0` on Debian GNU/Linux 12 (bookworm) on a Raspberry Pi.
+
+I can communicate with it at 9600 baud. I was able to listen to it with several different programs.
+
+Can I communicate with it at different speeds?
+Does that even matter?
+What kind of device does it show up at on other operating system?
+
 ```
 Hardware message: {'type': 'debug', 'message': 'Read line: None'}
 Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4320\t1000813\t14.02\t255\t111\t0\tx5724'}
