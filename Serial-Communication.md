@@ -25,6 +25,8 @@ A little more formatting
 
 #   202 4321    0   xC249
 ```
+
+```
 Hardware message: {'type': 'debug', 'message': 'Read line: None'}
 Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4320\t1000813\t14.02\t255\t111\t0\tx5724'}
 Hardware message: {'type': 'lap', 'racer_id': 1000813, 'sensor_id': 202, 'lap_time': 14.02}
