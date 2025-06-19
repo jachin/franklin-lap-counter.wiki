@@ -1,10 +1,12 @@
 Welcome to the franklin-lap-counter wiki!
 
-# Supported Hardware
+# Supported Lap Counting Hardware
 
 [Trackmate Racing's RC Lap Counter](https://trackmateracing.com/shop/en/r-c-lap-counter-transponder-system/122-759-rc-lap-counter.html#/126-software-free_download)
 
-# Operating System Support
+# Operating System and Hardware Support
+
+Raspberry Pi - I would assume just about all of them.
 
 [Raspberry Pi OS](https://en.wikipedia.org/wiki/Raspberry_Pi_OS)
 
