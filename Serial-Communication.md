@@ -8,6 +8,22 @@ Can I communicate with it at different speeds?
 Does that even matter?
 What kind of device does it show up at on other operating system?
 
+
+# Messages from the lap counter
+
+## Heartbeat
+
+These are messages that come through, on my test rig I only have one sensor hooked up.
+
+```
+Kinda raw version
+
+\x01#\t202\t4321\t0\txC249
+
+
+A little more formatting
+
+#   202 4321    0   xC249
 ```
 Hardware message: {'type': 'debug', 'message': 'Read line: None'}
 Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4320\t1000813\t14.02\t255\t111\t0\tx5724'}
