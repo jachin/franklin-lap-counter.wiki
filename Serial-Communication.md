@@ -15,14 +15,16 @@ What kind of device does it show up at on other operating system?
 
 These are messages that come through, on my test rig I only have one sensor hooked up.
 
+
+### Kinda raw version
+
 ```
-Kinda raw version
-
 \x01#\t202\t4321\t0\txC249
+```
 
+### A little more formatting
 
-A little more formatting
-
+```
 #   202 4321    0   xC249
 ```
 
