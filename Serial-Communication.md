@@ -79,3 +79,18 @@ b'\x01\x3f\x2c\x32\x33\x32\x2c\x30\x2c\x32\x34\x2c\x30\x2c\x0d\x0a',
 b'\x01\x3f\x2c\x32\x33\x32\x2c\x30\x2c\x39\x2c\x30\x2c\x0d\x0a',
 b'\x01\x3f\x2c\x32\x33\x32\x2c\x30\x2c\x31\x34\x2c\x31\x2c\x30\x0d\x0a',
 ```
+
+### Converted to ASCII
+
+```
+?,232,0,14,0,1,
+?,232,0,24,0,
+?,232,0,9,0,
+?,232,0,14,1,0
+```
+
+### What does it mean?
+
+I have no idea. I do know `\x01` which starts all the messages is an ASCII control character called "start of heading" so that makes sense. The rest? No idea.
+
+It does seem to work though
