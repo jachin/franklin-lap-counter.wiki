@@ -65,43 +65,17 @@ I think the `@` means is message about lap. I think the `202` is the sensor ID.
 
 `x5724` hopefully something that IDs this as a lap message because that's what I'm using it for.
 
+# Messages to the lap counter
+
+## Restart the Race
+
+As far as I know this is the only command you can _send_ to the lap counter
+
+### Raw Bytes
+
 ```
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4320\t1000813\t14.02\t255\t111\t0\tx5724'}
-Hardware message: {'type': 'lap', 'racer_id': 1000813, 'sensor_id': 202, 'lap_time': 14.02}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01#\t202\t4321\t0\txC249'}
-Hardware message: {'type': 'heartbeat'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01#\t202\t4322\t0\txC249'}
-Hardware message: {'type': 'heartbeat'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4323\t1000813\t20.64\t151\t111\t0\tx5724'}
-Hardware message: {'type': 'lap', 'racer_id': 1000813, 'sensor_id': 202, 'lap_time': 20.64}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01#\t202\t4324\t0\txC249'}
-Hardware message: {'type': 'heartbeat'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4325\t1000813\t25.21\t255\t111\t0\tx5724'}
-Hardware message: {'type': 'lap', 'racer_id': 1000813, 'sensor_id': 202, 'lap_time': 25.21}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01#\t202\t4326\t0\txC249'}
-Hardware message: {'type': 'heartbeat'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01@\t202\t4327\t1000813\t30.38\t255\t111\t0\tx5724'}
-Hardware message: {'type': 'lap', 'racer_id': 1000813, 'sensor_id': 202, 'lap_time': 30.38}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: \x01#\t202\t4328\t0\txC249'}
-Hardware message: {'type': 'heartbeat'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
-Hardware message: {'type': 'debug', 'message': 'Read line: None'}
+b'\x01\x3f\x2c\x32\x33\x32\x2c\x30\x2c\x31\x34\x2c\x30\x2c\x31\x2c\x0d\x0a',
+b'\x01\x3f\x2c\x32\x33\x32\x2c\x30\x2c\x32\x34\x2c\x30\x2c\x0d\x0a',
+b'\x01\x3f\x2c\x32\x33\x32\x2c\x30\x2c\x39\x2c\x30\x2c\x0d\x0a',
+b'\x01\x3f\x2c\x32\x33\x32\x2c\x30\x2c\x31\x34\x2c\x31\x2c\x30\x0d\x0a',
 ```
